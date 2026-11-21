@@ -1,5 +1,7 @@
 # ESI Calculator
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Employee 0.75% + employer 3.25% of gross wages (total 4%), wage ceiling Rs 21,000/month (Rs 25,000 for persons with disability), with the Rs 176/day employee-share exemption. **Estimate only — verify on esic.gov.in.**
 
 ## Run
